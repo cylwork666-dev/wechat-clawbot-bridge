@@ -1,0 +1,9 @@
+# No third-party Python dependencies.
+# bridge.py uses only the Python standard library (urllib, hashlib, json,
+# secrets, subprocess, ...). `requests` is intentionally NOT used: it hangs
+# against this host in some environments, while urllib/curl do not.
+#
+# System dependency (not a pip package):
+#   openssl CLI -- used for AES-128-ECB encryption of media uploads.
+#   Present by default on macOS and most Linux distributions.
+#   Verify with: openssl version
